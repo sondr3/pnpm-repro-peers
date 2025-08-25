@@ -1,0 +1,64 @@
+{
+  "name": "@repro/react",
+  "version": "0.0.1",
+  "private": false,
+  "sideEffects": [
+    "*.css"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.js",
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "typesVersions": {
+    "*": {
+      "*": [
+        "./dist/*"
+      ]
+    }
+  },
+  "files": [
+    "dist/",
+    "src/",
+    "readme.md"
+  ],
+  "scripts": {
+  },
+  "dependencies": {
+    "@react-aria/utils": "catalog:",
+    "@react-types/shared": "catalog:",
+    "clsx": "catalog:",
+    "motion": "catalog:",
+    "react-aria": "catalog:",
+    "react-aria-components": "catalog:",
+    "react-stately": "catalog:"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "6.6.4",
+    "@testing-library/react": "16.3.0",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "glob": "11.0.3",
+    "jsdom": "catalog:",
+    "tsdown": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  },
+  "peerDependencies": {
+    "@mantine/core": "catalog:",
+    "@mantine/dates": "catalog:",
+    "@mantine/dropzone": "catalog:",
+    "@mantine/hooks": "catalog:",
+    "@mantine/modals": "catalog:",
+    "@mantine/notifications": "catalog:",
+    "@mantine/nprogress": "catalog:",
+    "@mantine/spotlight": "catalog:",
+    "@tanstack/react-router": "catalog:",
+    "lucide-react": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "@repro/app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@repro/mantine-theme": "workspace:*",
+    "@fontsource-variable/inter": "5.2.6",
+    "@hookform/resolvers": "5.2.1",
+    "@mantine/core": "catalog:",
+    "@mantine/dates": "catalog:",
+    "@mantine/dropzone": "catalog:",
+    "@mantine/hooks": "catalog:",
+    "@mantine/modals": "catalog:",
+    "@mantine/notifications": "catalog:",
+    "@mantine/nprogress": "catalog:",
+    "@mantine/spotlight": "catalog:",
+    "@tanstack/react-query": "catalog:",
+    "@tanstack/react-router": "catalog:",
+    "@tanstack/react-table": "catalog:",
+    "clsx": "catalog:",
+    "dayjs": "1.11.13",
+    "lucide-react": "catalog:",
+    "posthog-js": "1.259.0",
+    "react": "catalog:",
+    "react-aria-components": "catalog:",
+    "react-dom": "catalog:",
+    "react-error-boundary": "6.0.0",
+    "react-hook-form": "7.62.0",
+    "valibot": "1.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.54.2",
+    "@tanstack/react-query-devtools": "catalog:",
+    "@tanstack/react-router-devtools": "catalog:",
+    "@tanstack/router-plugin": "catalog:",
+    "@total-typescript/ts-reset": "0.6.1",
+    "@types/node": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "@vitejs/plugin-react-swc": "catalog:",
+    "postcss": "8.5.6",
+    "postcss-preset-mantine": "catalog:",
+    "postcss-simple-vars": "7.0.1",
+    "typescript": "catalog:",
+    "vite": "catalog:"
+  }
+}
